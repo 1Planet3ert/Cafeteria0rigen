@@ -1,0 +1,23 @@
+{
+  "name": "cafeorigen-proyecto-final",
+  "version": "1.0.0",
+  "description": "Café Origen - cafetería de especialidad: catálogo Vue, API Express, pedidos de demostración y contacto.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "CafeOrigen",
+    "INF122",
+    "Express",
+    "Vue",
+    "API",
+    "cafeteria"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

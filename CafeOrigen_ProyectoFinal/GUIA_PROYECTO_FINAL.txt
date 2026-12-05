@@ -1,0 +1,46 @@
+GUÍA DE PROYECTO FINAL — CAFÉ ORIGEN
+
+1. PROPÓSITO
+Café Origen es una página web para una cafetería de especialidad y repostería artesanal. El proyecto organiza la información en cuatro secciones: Inicio, Menú, Nosotros y Contacto.
+
+2. TECNOLOGÍAS UTILIZADAS
+- HTML5 para la estructura de las páginas.
+- CSS3 para el diseño adaptable a computadoras, tabletas y teléfonos.
+- JavaScript para el carrito, validaciones, Canvas y comunicación con el servidor.
+- Vue 3 para el catálogo dinámico, la búsqueda y los filtros.
+- Node.js y Express para el servidor y la API.
+- localStorage para conservar el carrito en el navegador.
+
+3. FUNCIONES PARA DEMOSTRAR
+A. Inicio: muestra la presentación de Café Origen, sus características, una ambientación de audio opcional y un sello gráfico dibujado con Canvas.
+B. Menú: carga los ocho productos desde GET /api/menu. Permite buscar por nombre o descripción y filtrar por Café caliente, Bebidas frías o Repostería.
+C. Carrito: agrega productos, suma o resta cantidades, elimina productos y calcula el total. El carrito se conserva al cambiar de página o recargar el navegador.
+D. Pedido: confirma un pedido mediante POST /api/pedidos. Es únicamente una compra de demostración; no solicita datos bancarios ni realiza cobros.
+E. Nosotros: presenta el concepto, la historia y los valores de la cafetería.
+F. Contacto: valida nombre, correo y mensaje. Si el usuario selecciona Teléfono, se muestra y exige el número. El servidor recibe el formulario mediante POST /api/contacto.
+
+4. INSTALACIÓN Y EJECUCIÓN
+1) Abrir la carpeta del proyecto en Visual Studio Code.
+2) Abrir una terminal dentro de la carpeta.
+3) Ejecutar npm install.
+4) Ejecutar npm start. Si PowerShell bloquea npm, usar npm.cmd install y npm.cmd start.
+5) Visitar http://localhost:3000.
+
+5. API
+- GET /api/menu: devuelve los productos.
+- POST /api/pedidos: valida y registra un pedido de demostración.
+- GET /api/pedidos: muestra los pedidos registrados durante la ejecución actual.
+- POST /api/contacto: valida y registra un mensaje.
+- GET /api/mensajes: muestra los mensajes recibidos durante la ejecución actual.
+
+6. LIMITACIONES
+Los pedidos y mensajes se guardan en memoria y se pierden al apagar el servidor. El carrito queda guardado en el navegador. El sitio no tiene pasarela de pago ni realiza cobros reales. Las fotografías y Vue 3 se cargan desde internet.
+
+7. POSIBLES PRUEBAS
+- Abrir Menú y cambiar las categorías.
+- Buscar “latte” o “croissant”.
+- Agregar dos productos y comprobar que el contador aumenta.
+- Abrir el carrito, cambiar cantidades y revisar el total.
+- Confirmar el pedido y comprobar el número de pedido y el aviso de demostración.
+- Ir a Contacto y enviar un mensaje de prueba.
+- Consultar las rutas /api/menu, /api/pedidos y /api/mensajes en el navegador.

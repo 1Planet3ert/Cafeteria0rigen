@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Café Origen: café de especialidad, bebidas frías y repostería artesanal.">
+  <title>Café Origen | Inicio</title><link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">☕ Café <span>Origen</span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false">☰ Menú</button>
+  <nav class="nav-list" aria-label="Navegación principal">
+    <a class="active" href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a>
+  </nav>
+  <div class="header-actions"><button class="cart-open" type="button" data-open-cart>Mi pedido <span data-cart-count>0</span></button></div>
+</header>
+<section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">Café de especialidad · Hecho con cariño</span>
+    <h1>Un buen café cambia tu día.</h1>
+    <p>Descubre bebidas preparadas al momento y repostería artesanal. En Café Origen, cada taza tiene su propia historia.</p>
+    <a class="btn-primary" href="menu.html">Explorar el menú →</a>
+  </div>
+</section>
+<main class="container">
+  <div class="section-heading"><span class="eyebrow">Nuestra esencia</span><h2>Pequeños momentos, grandes sabores</h2><p>Un espacio para disfrutar, conversar y hacer una pausa.</p></div>
+  <section class="features">
+    <article class="feature"><div class="symbol">☕</div><h3>Café preparado al momento</h3><p>Bebidas de café con sabores equilibrados y preparaciones cuidadas.</p></article>
+    <article class="feature"><div class="symbol">🥐</div><h3>Repostería artesanal</h3><p>Acompaña tu bebida con algo recién horneado y delicioso.</p></article>
+    <article class="feature"><div class="symbol">🤎</div><h3>Un lugar para ti</h3><p>Ven a compartir, estudiar o simplemente disfrutar de un momento tranquilo.</p></article>
+  </section>
+  <section class="canvas-section">
+    <h2>Nuestro sello</h2><p>El origen de cada pausa está en una buena taza.</p>
+    <canvas id="canvasOrigen" width="340" height="150" aria-label="Sello ilustrado de Café Origen"></canvas>
+  </section>
+  <section class="multimedia">
+    <h2>Un momento de calma</h2><p>Reproduce una pequeña ambientación para acompañar tu visita al sitio.</p>
+    <audio controls loop preload="none">
+      <source src="https://cdn.pixabay.com/download/audio/2022/10/25/audio_946c8f5e4b.mp3?filename=coffee-shop-ambient-124745.mp3" type="audio/mpeg">
+      Tu navegador no permite reproducir este audio.
+    </audio>
+    <p class="demo-note">La reproducción es opcional y depende de la disponibilidad del audio externo.</p>
+  </section>
+</main>
+<footer class="site-footer"><div class="footer-links"><a href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a></div><p>© 2026 Café Origen · Café de especialidad & repostería artesanal</p></footer>
+<div id="cart-mount"></div>
+<script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script><script src="js/app.js" defer></script>
+</body></html>

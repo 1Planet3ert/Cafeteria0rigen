@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Comunícate con Café Origen."><title>Contacto | Café Origen</title><link rel="stylesheet" href="estilos.css"></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">☕ Café <span>Origen</span></a><button class="menu-toggle" type="button" aria-expanded="false">☰ Menú</button>
+<nav class="nav-list" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="nosotros.html">Nosotros</a><a class="active" href="contacto.html">Contacto</a></nav>
+<div class="header-actions"><button class="cart-open" type="button" data-open-cart>Mi pedido <span data-cart-count>0</span></button></div></header>
+<section class="page-intro"><h1>Hablemos</h1><p>¿Tienes alguna consulta, comentario o sugerencia? Escríbenos.</p></section>
+<main class="container contact-layout">
+<aside class="contact-info"><h2>Estamos para ayudarte</h2><p>🤎 Gracias por interesarte en Café Origen. Envíanos tu consulta mediante el formulario y te responderemos según la información de contacto que compartas.</p><p>☕ Para consultas sobre productos, pedidos o nuestro menú, selecciona el asunto correspondiente.</p><p class="demo-note">Este formulario es parte de una demostración académica; los mensajes se guardan en memoria mientras el servidor está encendido.</p></aside>
+<form class="contact-form" id="formContacto" novalidate><h2>Formulario de contacto</h2>
+<div class="form-group"><label for="nombre">Nombre completo</label><input id="nombre" name="nombre" type="text" required maxlength="80" placeholder="Tu nombre"></div>
+<div class="form-group"><label for="correo">Correo electrónico</label><input id="correo" name="correo" type="email" required placeholder="tucorreo@ejemplo.com"></div>
+<div class="form-group"><label for="asunto">Asunto</label><select id="asunto" name="asunto"><option>Consulta sobre el menú</option><option>Pedido</option><option>Comentarios o sugerencias</option><option>Otro</option></select></div>
+<div class="form-group"><label>Preferencia de respuesta</label><div class="radio-row"><label><input type="radio" name="preferencia" value="Correo" checked> Correo</label><label><input type="radio" name="preferencia" value="Teléfono"> Teléfono</label></div></div>
+<div class="form-group" id="campoTelefono" hidden><label for="telefono">Número de teléfono</label><input id="telefono" name="telefono" type="tel" placeholder="Tu número de teléfono"></div>
+<div class="form-group"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" required maxlength="2000" placeholder="Escribe tu mensaje..."></textarea></div>
+<button class="btn-primary" type="submit" id="btnEnviar">Enviar mensaje</button><p id="respuesta" aria-live="polite"></p>
+</form></main>
+<footer class="site-footer"><div class="footer-links"><a href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a></div><p>© 2026 Café Origen</p></footer>
+<div id="cart-mount"></div><script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script><script src="js/app.js" defer></script>
+</body></html>
